@@ -1,37 +1,62 @@
 # Sonu-Kumar-Jaiswal
 Azure DevOps Engineer | Microsoft Azure | Terraform | CI/CD | Azure DevOps Pipelines | Infrastructure as Code (IaC) | Git | Linux | Docker | Kubernetes | Automation & Cloud Infrastructure
-# Hi there, I'm Sonu 👋
+# 👋 Hi, I'm Sonu Kumar Jaiswal
 
-### 🚀 Azure DevOps Engineer | Cloud & Infrastructure Automation
+### 🚀 Azure DevOps Engineer | 4+ Years of DevOps Experience | Cloud Infrastructure & Automation
 
-I'm an Azure DevOps Engineer passionate about building, automating, and managing scalable cloud infrastructure using Microsoft Azure and DevOps tools.
+Experienced Azure DevOps Engineer with 5+ years of experience in implementing DevOps practices, automating infrastructure, managing cloud environments, and building CI/CD pipelines.
 
-### 🛠️ Technical Skills
+Passionate about designing scalable, secure, and reliable cloud infrastructure using Microsoft Azure, Terraform, and Azure DevOps.
 
-- **Cloud:** Microsoft Azure
-- **Infrastructure as Code:** Terraform
-- **CI/CD:** Azure DevOps Pipelines
-- **Version Control:** Git & GitHub
+I enjoy solving infrastructure challenges, automating repetitive tasks, improving deployment processes, and continuously exploring modern DevOps technologies.
+
+---
+
+### 💼 Professional Skills
+
+- **Cloud Platform:** Microsoft Azure
+- **CI/CD:** Azure DevOps, YAML Pipelines
+- **Infrastructure as Code:** Terraform, Terraform Modules
+- **Version Control:** Git, GitHub
 - **Scripting:** PowerShell, Bash
 - **Operating Systems:** Linux, Windows
-- **Containers:** Docker, Kubernetes
-- **Security:** Checkov, TFSec, tflint, trufflehog, Infracost
-- **Monitoring:** Azure Monitor, Log analityics
+- **Cloud Networking:** Virtual Networks, Subnets, NSG, VNet Peering, DNS
+- **Azure Services:** Virtual Machines, Storage Accounts, Resource Groups, Key Vault
+- **DevSecOps:** Checkov, TFSec, Infrastructure Security Scanning
+- **Web Server:** Nginx
 
-### 📌 Current Learning & Projects
+### 🛠️ Hands-on Experience & Projects
 
-- Building Azure infrastructure using Terraform modules.
-- Implementing CI/CD pipelines using Azure DevOps.
-- Automating infrastructure provisioning with Terraform.
-- Working on DevSecOps and Infrastructure Security.
-- Deploying applications on Azure Virtual Machines.
+- Designing and implementing CI/CD pipelines using Azure DevOps.
+- Provisioning Azure infrastructure using Terraform.
+- Developing reusable Terraform modules using `for_each` and variables.
+- Managing Terraform remote state using Azure Storage.
+- Implementing Infrastructure as Code (IaC) best practices.
+- Integrating security scanning tools into CI/CD pipelines.
+- Deploying and managing applications on Azure Virtual Machines.
+- Troubleshooting Azure networking, DNS, NSG, SSH and connectivity issues.
+- Implementing Git-based version control and infrastructure deployment workflows.
 
-### 🎯 My Goal
+### 📚 Currently Exploring
 
-To build secure, scalable, reliable, and automated cloud infrastructure while continuously improving my DevOps skills.
+- Advanced Azure Cloud Architecture
+- DevSecOps Implementation
+- Docker & Kubernetes
+- Terraform Advanced Modules
+- Azure Landing Zones
+- Cloud Security & Automation
+
+### 🎯 Professional Objective
+
+To contribute to modern cloud and DevOps engineering initiatives by building automated, secure, scalable, and highly available infrastructure while continuously improving operational efficiency.
 
 ### 🤝 Let's Connect
 
-I'm always interested in learning new technologies, collaborating on DevOps projects, and sharing knowledge.
+- **GitHub:** [SonuJ723](https://github.com/SonuJ723)
+- **LinkedIn:** [Add Your LinkedIn Profile URL]
 
-**Keep Learning | Keep Automating | Keep Growing 🚀**
+---
+
+⭐ *Building | Automating | Securing | Continuously Learning*
+
+**Keep Learning, Keep Automating! 🚀**
