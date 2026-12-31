@@ -1,4 +1,5 @@
 # Sonu-Kumar-Jaiswal
+Azure DevOps Engineer | Microsoft Azure | Terraform | CI/CD | Azure DevOps Pipelines | Infrastructure as Code (IaC) | Git | Linux | Docker | Kubernetes | Automation & Cloud Infrastructure
 # Hi there, I'm Sonu 👋
 
 ### 🚀 Azure DevOps Engineer | Cloud & Infrastructure Automation
