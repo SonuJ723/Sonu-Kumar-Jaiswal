@@ -15,8 +15,8 @@ I'm an Azure DevOps Engineer passionate about building, automating, and managing
 - **Scripting:** PowerShell, Bash
 - **Operating Systems:** Linux, Windows
 - **Containers:** Docker, Kubernetes
-- **Security:** Checkov, TFSec
-- **Monitoring:** Azure Monitor
+- **Security:** Checkov, TFSec, tflint, trufflehog, Infracost
+- **Monitoring:** Azure Monitor, Log analityics
 
 ### 📌 Current Learning & Projects
 
